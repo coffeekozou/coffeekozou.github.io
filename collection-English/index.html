@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-TP2E3FYR2S"></script>
     <script>
@@ -11,18 +12,23 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="From Showa retro corporate mascots such as Sato-chan and Pyon-chan, to modern figures such as VAG (Medicom Toy), the admin shares treasures carefully collected. Sato chan figure vintage Pyon chan figure vintage">  
+    <meta name="description"
+        content="From Showa retro corporate mascots such as Sato-chan and Pyon-chan, to modern figures such as VAG (Medicom Toy), the admin shares treasures carefully collected. Sato chan figure vintage Pyon chan figure vintage">
     <meta property="og:site_name" content="なないろまーぶる/My Favorite Mascots | こぞうのLAB">
     <meta property="og:title" content="なないろまーぶる/My Favorite Mascots | こぞうのLAB">
-    <meta name="description" content="From Showa retro corporate mascots such as Sato-chan and Pyon-chan, to modern figures such as VAG (Medicom Toy), the admin shares treasures carefully collected. Sato chan figure vintage Pyon chan figure vintage">
+    <meta name="description"
+        content="From Showa retro corporate mascots such as Sato-chan and Pyon-chan, to modern figures such as VAG (Medicom Toy), the admin shares treasures carefully collected. Sato chan figure vintage Pyon chan figure vintage">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://kozou-lab.com/">
-    <meta property="og:description" content="From Showa retro corporate mascots such as Sato-chan and Pyon-chan, to modern figures such as VAG (Medicom Toy), the admin shares treasures carefully collected. Sato chan figure vintage Pyon chan figure vintage">
-    <meta property="og:image" content="https://kozou-lab.com/ogp_main.png"> <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:description"
+        content="From Showa retro corporate mascots such as Sato-chan and Pyon-chan, to modern figures such as VAG (Medicom Toy), the admin shares treasures carefully collected. Sato chan figure vintage Pyon chan figure vintage">
+    <meta property="og:image" content="https://kozou-lab.com/ogp_main.png">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="なないろまーぶる/My Favorite Mascots | こぞうのLAB">
-    <meta name="twitter:description" content="From Showa retro corporate mascots such as Sato-chan and Pyon-chan, to modern figures such as VAG (Medicom Toy), the admin shares treasures carefully collected. Sato chan figure vintage Pyon chan figure vintage">
+    <meta name="twitter:description"
+        content="From Showa retro corporate mascots such as Sato-chan and Pyon-chan, to modern figures such as VAG (Medicom Toy), the admin shares treasures carefully collected. Sato chan figure vintage Pyon chan figure vintage">
     <meta name="twitter:image" content="https://kozou-lab.com/ogp_main.jpg">
-    
+
     <title>なないろまーぶる/My Favorite Mascots | こぞうのLAB</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,8 +41,11 @@
             --bg-antique: #f2ede4;
             --accent-wood: #8d6e63;
         }
-        body { background-color: var(--bg-antique); }
-        
+
+        body {
+            background-color: var(--bg-antique);
+        }
+
         .stock-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -47,39 +56,49 @@
         }
 
         @media (max-width: 768px) {
-            .stock-grid { grid-template-columns: 1fr; }
+            .stock-grid {
+                grid-template-columns: 1fr;
+            }
         }
 
         .collection-card {
             background-color: #fff;
             border-radius: 12px;
             overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
             transition: transform 0.3s ease;
             border: 1px solid #e0d9ce;
             display: flex;
             flex-direction: column;
         }
-        .collection-card:hover { transform: translateY(-5px); }
-        
+
+        .collection-card:hover {
+            transform: translateY(-5px);
+        }
+
         .item-photo {
             width: 100%;
-            aspect-ratio: 1 / 1; 
-            background-color: #f9f9f9; 
+            aspect-ratio: 1 / 1;
+            background-color: #f9f9f9;
             overflow: hidden;
             display: flex;
             align-items: center;
             justify-content: center;
         }
-        
+
         .item-photo img {
-            width: 250px; 
+            width: 250px;
             height: 250px;
-            object-fit: contain; 
+            object-fit: contain;
             image-rendering: -webkit-optimize-contrast;
         }
 
-        .item-info { padding: 20px; text-align: left; flex-grow: 1; }
+        .item-info {
+            padding: 20px;
+            text-align: left;
+            flex-grow: 1;
+        }
+
         .category-tag {
             font-size: 0.7rem;
             color: #fff;
@@ -100,46 +119,115 @@
             justify-content: center;
             text-align: center;
         }
+
+        /* eBay専用テキスト広告ボックス */
+        .ebay-pr-box {
+            max-width: 880px;
+            margin: 40px auto;
+            padding: 20px 24px;
+            background-color: #faf7f2;
+            border: 1px solid #e0d9ce;
+            border-radius: 12px;
+            text-align: left;
+            box-sizing: border-box;
+        }
+
+        .ebay-pr-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .ebay-pr-badge {
+            font-size: 0.7rem;
+            font-weight: bold;
+            color: #fff;
+            background-color: var(--accent-wood);
+            padding: 2px 8px;
+            border-radius: 4px;
+            letter-spacing: 0.05em;
+        }
+
+        .ebay-pr-title {
+            font-size: 0.95rem;
+            font-weight: bold;
+            color: #4a3f35;
+        }
+
+        .ebay-pr-text {
+            font-size: 0.85rem;
+            line-height: 1.6;
+            color: #555;
+            margin: 0 0 12px 0;
+        }
+
+        .ebay-pr-link {
+            display: inline-block;
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: #8d6e63;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .ebay-pr-link:hover {
+            color: #5d4037;
+        }
+
+        .ebay-pr-note {
+            font-size: 0.72rem;
+            color: #888;
+            margin: 10px 0 0 0;
+        }
+        /* ここまでeBay専用テキスト広告ボックス */
+
     </style>
 
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9452786854049940"
-     crossorigin="anonymous"></script>
+        crossorigin="anonymous"></script>
 
 </head>
+
 <body>
     <header>
-    <a href="../index.html" class="logo">          
-          <svg class="flask-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-          <path d="M30,80 L70,80 L55,45 L45,45 Z" fill="#4CAF50" />
-          <path d="M40,15 L60,15 L60,40 L85,85 A5,5 0 0,1 80,95 L20,95 A5,5 0 0,1 15,85 L40,40 Z" fill="none" stroke="#333" stroke-width="6" stroke-linejoin="round"/>
-          <line x1="35" y1="15" x2="65" y2="15" stroke="#333" stroke-width="6" stroke-linecap="round"/>
-          <circle cx="45" cy="70" r="4" fill="#FFFFFF" />
-          </svg>こぞうLAB
-    </a>
-    <nav>
-        <ul>
+        <a href="../index.html" class="logo">
+            <svg class="flask-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+                <path d="M30,80 L70,80 L55,45 L45,45 Z" fill="#4CAF50" />
+                <path d="M40,15 L60,15 L60,40 L85,85 A5,5 0 0,1 80,95 L20,95 A5,5 0 0,1 15,85 L40,40 Z" fill="none"
+                    stroke="#333" stroke-width="6" stroke-linejoin="round" />
+                <line x1="35" y1="15" x2="65" y2="15" stroke="#333" stroke-width="6" stroke-linecap="round" />
+                <circle cx="45" cy="70" r="4" fill="#FFFFFF" />
+            </svg>こぞうLAB
+        </a>
+        <nav>
+            <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="index.html">Collection TOP</a></li>
                 <li><a href="../about.html">About</a></li>
                 <li><a href="https://peko88.seesaa.net/" target="_blank">Blog ➡</a></li>
-        </ul>
-    </nav>
+            </ul>
+        </nav>
     </header>
 
     <main class="container">
         <nav class="breadcrumb" style="font-size: 0.8rem; margin: 10px 0 20px 0; color: #888; text-align: left;">
-            <a href="../index.html" style="color: inherit; text-decoration: none;">Home</a> &nbsp;&gt;&nbsp; Collection TOP
+            <a href="../index.html" style="color: inherit; text-decoration: none;">Home</a> &nbsp;&gt;&nbsp; Collection
+            TOP
         </nav>
 
         <h1 style="line-height: 1.2; text-align: center;">
-        <span style="font-size: 1em; letter-spacing: 0.05em;">なないろまーぶる</span><br>
-        <span style="font-size: 0.5em; color: #666; font-weight: normal; letter-spacing: 0.1em;">My Favorite Mascots</span>
+            <span style="font-size: 1em; letter-spacing: 0.05em;">なないろまーぶる</span><br>
+            <span style="font-size: 0.5em; color: #666; font-weight: normal; letter-spacing: 0.1em;">My Favorite
+                Mascots</span>
         </h1>
         <p class="sub-text" style="text-align: center;">Nostalgic Showa retro figures.<br>
             From Showa retro to VAG gachapon.<br>
             The history of my collection.</p>
         <p class="sub-text" style="text-align: center;">
-            During the Showa era (1926–1989), these corporate mascots were placed at the entrances of Japanese pharmacies and given out as presents to children. All items in the collection featured here belong to the site administrator.
+            During the Showa era (1926–1989), these corporate mascots were placed at the entrances of Japanese
+            pharmacies and given out as presents to children. All items in the collection featured here belong to the
+            site administrator.
         </p>
 
         <!--<div class="ad-row">
@@ -159,7 +247,8 @@
                 <div class="item-info">
                     <span class="category-tag">Promo</span>
                     <h3 style="margin: 0 0 10px 0;">Sato-chan</h3>
-                    <p style="font-size: 0.85rem; color: #666;">Familiar in front of pharmacies. Each one is hand-painted and has great depth.</p>
+                    <p style="font-size: 0.85rem; color: #666;">Familiar in front of pharmacies. Each one is
+                        hand-painted and has great depth.</p>
                     <p><a href="satochan.html" class="link-btn">View Details ➡</a></p>
                 </div>
             </div>
@@ -168,7 +257,8 @@
                 <div class="item-info">
                     <span class="category-tag">Promo</span>
                     <h3 style="margin: 0 0 10px 0;">Pyon-chan</h3>
-                    <p style="font-size: 0.85rem; color: #666;">Used to watch over the storefront in the old days. Where did they all go?</p>
+                    <p style="font-size: 0.85rem; color: #666;">Used to watch over the storefront in the old days. Where
+                        did they all go?</p>
                     <p><a href="pyonchan.html" class="link-btn">View Details ➡</a></p>
                 </div>
             </div>
@@ -177,7 +267,8 @@
                 <div class="item-info">
                     <span class="category-tag">Promo</span>
                     <h3 style="margin: 0 0 10px 0;">Showa Retro Goods Part 1</h3>
-                    <p style="font-size: 0.85rem; color: #666;">The early Colgen Kowa frog, before Kero-chan & Koro-chan, etc.</p>
+                    <p style="font-size: 0.85rem; color: #666;">The early Colgen Kowa frog, before Kero-chan &
+                        Koro-chan, etc.</p>
                     <p><a href="others_1.html" class="link-btn">View Details ➡</a></p>
                 </div>
             </div>
@@ -185,26 +276,27 @@
 
         <!-- eBay専用テキスト広告 -->
         <div class="ebay-pr-box">
-        <div class="ebay-pr-header">
-             <span class="ebay-pr-badge">PR</span>
-             <span class="ebay-pr-title">Search Vintage Japanese Corporate Mascots on eBay</span>
-        </div>
-                    <p class="ebay-pr-text">
-                    Looking for Showa retro corporate mascots or vintage Japanese promotional figures? You can check current listings and availability worldwide via eBay.
-                    </p>
-        <div>
-            <a href="https://ebay.us/Up6ych" target="_blank" rel="nofollow noopener" class="ebay-pr-link">
-            Browse Vintage Japanese Corporate Mascot Figures on eBay ➡
-            </a>
-        </div>
+            <div class="ebay-pr-header">
+                <span class="ebay-pr-badge">PR</span>
+                <span class="ebay-pr-title">Search Vintage Japanese Corporate Mascots on eBay</span>
+            </div>
+            <p class="ebay-pr-text">
+                Looking for Showa retro corporate mascots or vintage Japanese promotional figures? You can check current
+                listings and availability worldwide via eBay.
+            </p>
+            <div>
+                <a href="https://ebay.us/Up6ych" target="_blank" rel="nofollow noopener" class="ebay-pr-link">
+                    Browse Vintage Japanese Corporate Mascot Figures on eBay ➡
+                </a>
+            </div>
             <p class="ebay-pr-note">
-            * External link to eBay. As an eBay Partner, this site may earn from qualifying purchases.
+                * External link to eBay. As an eBay Partner, this site may earn from qualifying purchases.
             </p>
         </div>
         <!-- ここまでeBay専用テキスト広告 -->
 
 
-         <!--<div class="stock-grid">
+        <!--<div class="stock-grid">
              <div class="collection-card">
                 <div class="item-photo"><img src="images/others_05_front.png" alt="Chugai Pharmaceutical's Mr. Hanahana finger puppet"></div>
                 <div class="item-info">
@@ -304,7 +396,7 @@
                     <p><a href="others_8.html" class="link-btn">View Details ➡</a></p>
                 </div>
             </div>-->
-            <!--<div class="collection-card">
+        <!--<div class="collection-card">
                 <div class="item-photo"><img src="images/others_34_front.png" alt="山之内製薬 かゆみどめパッチかゆみちゃん指人形"></div>
                 <div class="item-info">
                     <span class="category-tag">Promo</span>
@@ -333,7 +425,7 @@
                  data-ad-format="auto"
                  data-full-width-responsive="true"></ins>
             <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-        </div>-->  
+        </div>-->
 
         <!--<h2 style="text-align: center;">New Favorites</h2>
         <div class="stock-grid">
@@ -369,30 +461,34 @@
 
         <div style="margin-top: 50px; text-align: center;">
             <a href="../index.html" class="btn">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="width: 1.2em; height: 1.2em; vertical-align: middle; margin-right: 8px;">
-            <path d="M15,50 L50,20 L85,50" fill="none" stroke="var(--accent-color)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M25,50 L25,85 L75,85 L75,50" fill="none" stroke="#555" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-            <rect x="42" y="65" width="16" height="20" fill="#555" rx="2"/>
-            </svg>
-        Home ➡
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"
+                    style="width: 1.2em; height: 1.2em; vertical-align: middle; margin-right: 8px;">
+                    <path d="M15,50 L50,20 L85,50" fill="none" stroke="var(--accent-color)" stroke-width="8"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M25,50 L25,85 L75,85 L75,50" fill="none" stroke="#555" stroke-width="8"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                    <rect x="42" y="65" width="16" height="20" fill="#555" rx="2" />
+                </svg>
+                Home ➡
             </a>
         </div>
 
     </main>
-    
+
     <footer style="margin-top: 80px; padding: 40px 20px;">
         <p style="font-size: 0.8rem; letter-spacing: 0.05em; color: #aaa;">
             &copy; 2026 Kozou's Lab. — なないろまーぶる Since 2008
         </p>
-        
+
         <p>
-        <a href="../privacy.html" style="color: #aaa; text-decoration: none; font-size: 0.7rem;">プライバシーポリシー</a>
-        <span style="color: #ccc; margin: 0 8px;">|</span>
-        <a href="../about.html" style="color: #aaa; text-decoration: none; font-size: 0.7rem;">運営者情報</a>
-        <span style="color: #ccc; margin: 0 8px;">|</span>
-        <a href="../contact.html" style="color: #aaa; text-decoration: none; font-size: 0.7rem;">お問い合わせ</a>
+            <a href="../privacy.html" style="color: #aaa; text-decoration: none; font-size: 0.7rem;">プライバシーポリシー</a>
+            <span style="color: #ccc; margin: 0 8px;">|</span>
+            <a href="../about.html" style="color: #aaa; text-decoration: none; font-size: 0.7rem;">運営者情報</a>
+            <span style="color: #ccc; margin: 0 8px;">|</span>
+            <a href="../contact.html" style="color: #aaa; text-decoration: none; font-size: 0.7rem;">お問い合わせ</a>
         </p>
 
     </footer>
 </body>
+
 </html>
