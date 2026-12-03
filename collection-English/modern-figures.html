@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TP2E3FYR2S"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-TP2E3FYR2S');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Figure Collection. Keronen Keros, Tiny Koijaras, Spacey Monster Bo, Chutchu the Mouse, Gentleman Monster Bird Formal, Babababa.">
+    <meta property="og:site_name" content="なないろまーぶる/My Favorite Mascots | こぞうLAB">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kozou-lab.com/">
+    <meta property="og:description" content="Figure Collection. Keronen Keros, Tiny Koijaras, Spacey Monster Bo, Chutchu the Mouse, Gentleman Monster Bird Formal, Babababa.">
+    <meta property="og:image" content="https://kozou-lab.com/ogp_main.png"> <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="なないろまーぶる/My Favorite Mascots | こぞうLAB">
+    <meta name="twitter:description" content="Figure Collection. Keronen Keros, Tiny Koijaras, Spacey Monster Bo, Chutchu the Mouse, Gentleman Monster Bird Formal, Babababa.">
+    <meta name="twitter:image" content="https://kozou-lab.com/ogp_main.jpg">
+    <title>あたらしいフィギュア/Modern Artist Figures - なないろまーぶる | こぞうLAB</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://www.kozou-lab.com/collection/modern-figures.html">
+
+    <style>
+        body {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            background-color: #f8f9fa;
+            color: #2c3e50;            
+        }
+
+        .tag {
+            background-color: #34495e;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        .memo {
+            margin-top: 15px;
+            font-size: 0.8rem;
+            color: #888;
+            border-top: 1px dotted #ccc;
+            padding-top: 8px;
+        }
+
+        /* --- 魔法を解く：図鑑ページ専用のカード設定 --- */
+        .stock-grid {
+            display: block !important; /* グリッド（横並び）を解除して、カードを1枚ずつ縦に積む */
+        }
+
+        .stock-card {
+            display: block !important; /* 縦固定を解除 */
+            max-width: 100% !important;
+            margin-bottom: 40px;
+            background: #fff;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* PC（画面幅768px以上）で「写真と文章」を横に並べる */
+        @media (min-width: 768px) {
+            .card-body {
+                display: flex !important;
+                gap: 40px;
+                align-items: flex-start;
+            }
+            .image-section { flex: 0 0 280px; }
+            .text-section { flex: 1; }
+        }
+
+        /* --- 画像ギャラリーの調整 --- */
+        .image-gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 15px;
+            align-items: center;
+        }
+
+        .main-image {
+            width: 100%;
+            max-width: 250px;
+            aspect-ratio: 1 / 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #eee;
+        }
+
+        .main-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .sub-images {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .sub-images img {
+            width: 55px;
+            height: 55px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+
+        .sub-images img:hover {
+            border-color: #8d6e63;
+        }
+
+        .description {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            color: #444;
+            text-align: left;
+            margin: 0 0 15px 0;
+        }
+
+        .card-header {
+            margin-bottom: 20px;
+        }
+
+        .card-header h2 {
+            font-size: 1.2rem;
+            margin: 0;
+            font-weight: 700;
+            color: #5d4037;
+        }
+
+/* eBay専用テキスト広告ボックス（個別埋め込み用） */
+        .ebay-pr-box {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px 24px;
+            background-color: #fcfbf8 !important;
+            border: 1px solid #eee !important;
+            border-radius: 12px;
+            text-align: left;
+            box-sizing: border-box;
+        }
+
+        .ebay-pr-header {
+            display: flex !important;
+            align-items: center !important;
+            gap: 10px !important;
+            margin-bottom: 10px !important;
+        }
+
+        .ebay-pr-badge {
+            font-size: 0.7rem !important;
+            font-weight: bold !important;
+            color: #fff !important;
+            background-color: #34495e !important; /* 変数がない環境でも茶色になるよう直接指定 */
+            padding: 2px 8px !important;
+            border-radius: 4px !important;
+            letter-spacing: 0.05em !important;
+        }
+
+        .ebay-pr-title {
+            font-size: 0.95rem !important;
+            font-weight: bold !important;
+            color: #4a3f35 !important;
+        }
+
+        .ebay-pr-text {
+            font-size: 0.85rem !important;
+            line-height: 1.6 !important;
+            color: #2c3e50 !important;
+            margin: 0 0 12px 0 !important;
+        }
+
+        .ebay-pr-link {
+            display: inline-block !important;
+            font-size: 0.9rem !important;
+            font-weight: bold !important;
+            color: #8d6e63 !important;
+            text-decoration: underline !important;
+            text-underline-offset: 3px !important;
+        }
+
+        .ebay-pr-link:hover {
+            color: #5d4037 !important;
+        }
+
+        .ebay-pr-note {
+            font-size: 0.72rem !important;
+            color: #888 !important;
+            margin: 10px 0 0 0 !important;
+        }
+
+
+    </style>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9452786854049940"
+     crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+    <header>
+        <a href="../index.html" class="logo">          
+          <svg class="flask-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+          <path d="M30,80 L70,80 L55,45 L45,45 Z" fill="#4CAF50" />
+          <path d="M40,15 L60,15 L60,40 L85,85 A5,5 0 0,1 80,95 L20,95 A5,5 0 0,1 15,85 L40,40 Z" fill="none" stroke="#333" stroke-width="6" stroke-linejoin="round"/>
+          <line x1="35" y1="15" x2="65" y2="15" stroke="#333" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="45" cy="70" r="4" fill="#FFFFFF" />
+          </svg>こぞうLAB
+        </a>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="index.html">Collection TOP</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="https://peko88.seesaa.net/" target="_blank">Blog ➡</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <nav class="breadcrumb" style="font-size: 0.8rem; margin: 10px 0 20px 0; color: #888; text-align: left;">
+            <a href="../index.html" style="color: inherit; text-decoration: none;">Home</a> &nbsp;&gt;&nbsp;
+            <a href="index.html" style="color: inherit; text-decoration: none;">Collection TOP</a> &nbsp;&gt;&nbsp;
+            New Favorites
+        </nav>
+
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h1 class="page-title" style="color: #2c3e50;">New Favorites</h1>
+            <p class="sub-text" style="color: #7f8c8d;">Modern Artist Figures & VAG Collection<br>
+            Figures by various creators that I bought on impulse. They are somewhat quirky, and just looking at them is fun.</p>
+        </div>
+
+        <div class="stock-grid">
+            <div class="stock-card">
+                <div class="card-header">
+                    <h2>Keronen Keros / ケローネンケロス Noriya Takeyama x Kow Yokoyama </h2>
+                    <span class="tag">Figure</span>
+                </div>
+                <div class="card-body">
+                    <div class="image-section">
+                        <div class="image-gallery">
+                            <div class="main-image">
+                                <img src="../collection/images/keronen_top.png" alt="Keronen Keros" id="main-kero">
+                            </div>
+                            <div class="sub-images">
+                                <img src="../collection/images/keronen_top.png" alt="Keronen Keros" onclick="document.getElementById('main-kero').src=this.src">
+                                <img src="../collection/images/keronen_02.png" alt="Keronen Keros" onclick="document.getElementById('main-kero').src=this.src">
+                                <img src="../collection/images/keronen_03.png" alt="Keronen Keros" onclick="document.getElementById('main-kero').src=this.src">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-section">
+                        <div class="description">
+                            Keronen Keros / ケローネン ケロス Noriya Takeyama x Kow Yokoyama <br>
+                            A collaboration between Kow Yokoyama, Noriya Takeyama, and Sentinel. The design reminds me of the frog from Poolys.<br><br>
+                            The fine details are really intricate, and after thinking it over a lot, I decided to buy this one. The material is PVC and a bit firm.<br>
+                            The egg-shaped frog powered suit features an opening and closing head hatch that can hold a tadpole pilot (OTM) inside, and both arms and legs are movable.
+                        </div>
+                        <div class="memo">Acquired:2019</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card">
+                <div class="card-header">
+                    <h2>Tiny Koijaras / ちっこいコイジャラス Noriya Takeyama</h2>
+                    <span class="tag">Figure</span>
+                </div>
+                <div class="card-body">
+                    <div class="image-section">
+                        <div class="image-gallery">
+                            <div class="main-image">
+                                <img src="../collection/images/koijarus_top.png" alt="Tiny Koijaras ちっこいコイジャラス" id="main-kero">
+                            </div>
+                            <div class="sub-images">
+                                <img src="../collection/images/koijarus_top.png" alt="Tiny Koijaras ちっこいコイジャラス" onclick="document.getElementById('main-kero').src=this.src">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-section">
+                        <div class="description">
+                            Tiny Koijaras / ちっこいコイジャラス Noriya Takeyama<br>
+                            I happened to find this at Yamashiroya. It's signed. I bought it at the store, and because I love its worldview, I'm displaying it unopened (lol).<br>
+                            Each individual figure had slightly different coloring, so I just went with my gut and bought it.<br><br>
+                            Parts configuration (articulation): 5 parts (kanchaku joints in the head, both arms, both legs, tail, etc.)
+                        </div>
+                        <div class="memo">Acquired:2019</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card">
+                <div class="card-header">
+                    <h2>Chutchu the Mouse / ネズミのチュッチュ Konosuke Chishima (C-toy's)</h2>
+                    <span class="tag">Figure</span>
+                </div>
+                <div class="card-body">
+                    <div class="image-section">
+                        <div class="image-gallery">
+                            <div class="main-image">
+                                <img src="../collection/images/chuchu_01.png" alt="Chutchu the Mouse ネズミのチュッチュ" id="main-chu">
+                            </div>
+                            <div class="sub-images">
+                                <img src="../collection/images/chuchu_01.png" alt="Chutchu the Mouse ネズミのチュッチュ" onclick="document.getElementById('main-chu').src=this.src">
+                                <img src="../collection/images/chuchu_02.png" alt="Chutchu the Mouse ネズミのチュッチュ" onclick="document.getElementById('main-chu').src=this.src">
+                                <img src="../collection/images/chuchu_03.png" alt="Chutchu the Mouse ネズミのチュッチュ" onclick="document.getElementById('main-chu').src=this.src">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-section">
+                        <div class="description">
+                            Chutchu the Mouse / ネズミのチュッチュ Konosuke Chishima (C-toy's)<br>
+                            A soft vinyl figure of the popular character "Chutchu the Mouse," created by Konosuke Chishima (C-toy's).<br><br>
+                            Parts configuration (articulation): 2 parts (kanchaku joints in the head / torso)<br>
+                            He has a unique backstory: "He is serving time on a false charge of stealing cheese, but because he is so small, he sneaks out every day to enjoy a walk." It features a warm, asymmetrical sculpt.
+                        </div>
+                        <div class="memo">Acquired:2019</div>
+                    </div>
+                </div>
+            </div>
+
+        <!-- eBay専用テキスト広告 -->
+        <div class="ebay-pr-box">
+            <div class="ebay-pr-header">
+                <span class="ebay-pr-badge">PR</span>
+                <span class="ebay-pr-title">Search Konosuke Chishima (C-toy's) Sofubi on eBay</span>
+            </div>
+            <p class="ebay-pr-text">
+                Looking for Konosuke Chishima (C-toy's) soft vinyl figures like Chutchu the Mouse or Babababa? You can check current
+                listings and availability worldwide via eBay.
+            </p>
+            <div>
+                <a href="https://ebay.us/G4pP67" target="_blank" rel="nofollow noopener" class="ebay-pr-link">
+                    Browse Konosuke Chishima Sofubi Figures on eBay ➡
+                </a>
+            </div>
+            <p class="ebay-pr-note">
+                * External link to eBay. As an eBay Partner, this site may earn from qualifying purchases.
+            </p>
+        </div>
+        <!-- ここまでeBay専用テキスト広告 -->
+
+            <div class="stock-card">
+                <div class="card-header">
+                    <h2>Spacey Monster Bo Nishikigoi Color / 上の空怪獣ボー錦鯉 Konosuke Chishima (C-toy's)</h2>
+                    <span class="tag">Figure</span>
+                </div>
+                <div class="card-body">
+                    <div class="image-section">
+                        <div class="image-gallery">
+                            <div class="main-image">
+                                <img src="../collection/images/bo_01.png" alt="上の空怪獣ボー錦鯉 Spacey Monster Bo Nishikigoi" id="main-koi">
+                            </div>
+                            <div class="sub-images">
+                                <img src="../collection/images//bo_01.png" alt="上の空怪獣ボー錦鯉 Spacey Monster Bo Nishikigoi" onclick="document.getElementById('main-koi').src=this.src">
+                                <img src="../collection/images//bo_02.png" alt="上の空怪獣ボー錦鯉 Spacey Monster Bo Nishikigoi" onclick="document.getElementById('main-koi').src=this.src">
+                                <img src="../collection/images//bo_03.png" alt="上の空怪獣ボー錦鯉 Spacey Monster Bo Nishikigoi" onclick="document.getElementById('main-koi').src=this.src">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-section">
+                        <div class="description">
+                            Spacey Monster Bo Nishikigoi (Koi) Color / 上の空怪獣ボー錦鯉カラー Konosuke Chishima (C-toy's)<br>
+                            A soft vinyl figure of the soothing character "Spacey Monster Bo," who is always blankly gazing up at the sky.<br><br>
+                            Parts configuration (articulation): 2 parts (kanchaku joints in the head / torso)<br>
+                            A Japanese-style coloring inspired by the traditional Japanese "Nishikigoi" (koi carp). The design features striking red (beni) and black (sumi) patterns on a white base, making it one of the limited-edition motifs.
+                        </div>
+                        <div class="memo">Acquired:2019</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card">
+                <div class="card-header">
+                    <h2>Babababa Space / Babababa 宇宙 Konosuke Chishima (C-toy's)</h2>
+                    <span class="tag">Figure</span>
+                </div>
+                <div class="card-body">
+                    <div class="image-section">
+                        <div class="image-gallery">
+                            <div class="main-image">
+                                <img src="../collection/images/Babababa_01_front.png" alt="Babababa 宇宙 Babababa Space Galaxy" id="main-05">
+                            </div>
+                            <div class="sub-images">
+                                <img src="../collection/images/Babababa_01_front.png" alt="Babababa 宇宙 Babababa Space Galaxy" onclick="document.getElementById('main-05').src=this.src">
+                                <img src="../collection/images/Babababa_01_back.png" alt="Babababa 宇宙 Babababa Space Galaxy" onclick="document.getElementById('main-05').src=this.src">
+                                <img src="../collection/images/Babababa_01_side.png" alt="Babababa 宇宙 Babababa Space Galaxy" onclick="document.getElementById('main-05').src=this.src">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-section">
+                        <div class="description">
+                            Babababa Space / Babababa 宇宙 Konosuke Chishima (C-toy's)<br>
+                            I thought it looked so pretty that before I knew it, I had clicked "buy." Maybe because it's a little unstable, it falls over a lot (lol).<br>
+                            The space pattern appears to be hand-painted. So intricate.<br><br>
+                            Parts configuration (articulation): 4 parts (kanchaku joints in the head, both arms, and lower body)<br>
+                            An original soft vinyl figure, Babababa, by illustrator and sculptor Konosuke Chishima (C-toy's).<br>
+                            A monster character known for its horns and charming expression, this variation features a fantastical galaxy-inspired paint job with glitter.<br>
+                            It's a colorway where you can enjoy the unique gradients and stardust-like texture that only hand-painting can offer. The price was 3,500 yen.
+                        </div>
+                        <div class="memo">Acquired:2020</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card">
+                <div class="card-header">
+                    <h2>Gentleman Monster Bird Formal Standard Color / 紳士怪鳥フォーマル chima group</h2>
+                    <span class="tag">Figure</span>
+                </div>
+                <div class="card-body">
+                    <div class="image-section">
+                        <div class="image-gallery">
+                            <div class="main-image">
+                                <img src="../collection/images/kaicyou_01_front.png" alt="Gentleman Monster Bird Formal" id="main-04">
+                            </div>
+                            <div class="sub-images">
+                                <img src="../collection/images/kaicyou_01_front.png" alt="GentlemanMonsterBirdFormal" onclick="document.getElementById('main-04').src=this.src">
+                                <img src="../collection/images/kaicyou_01_back.png" alt="GentlemanMonsterBird Formal" onclick="document.getElementById('main-04').src=this.src">
+                                <img src="../collection/images/kaicyou_01_side.png" alt="Gentleman Monster Bird Formal" onclick="document.getElementById('main-04').src=this.src">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-section">
+                        <div class="description">
+                            Gentleman Monster Bird Formal Standard / Banana Color/ 紳士怪鳥フォーマル（スタンダード／バナナカラー） chima group<br>
+                            I used to think it was a banana, so I was surprised to learn it's actually a bird (lol).<br>
+                            I saw it on X and was captivated by what a weird little guy it was.Approx. 13cm<br>
+                            Parts configuration (articulation): 2-part split of upper body (head) and lower body (torso / peel section) (kanchaku joints)<br><br>
+                            A soft vinyl figure of "Gentleman Monster Bird Formal," a signature work from the early days of indie soft vinyl maker "chima group," first released in July 2012.<br>
+                            It features a humorous sculpt of a "peeled banana" styled to look like a top hat and tailcoat, and this specific piece is from the 2020 production batch in the classic banana colorway (yellow body with dark brown hat and legs, and an orange beak).<br>
+                            Everything from the design and sculpting to painting and assembly is handmade by the creator (Made in Japan).
+                        </div>
+                        <div class="memo">Acquired:2020</div>
+                    </div>
+                </div>
+            </div>
+
+        <!-- eBay専用テキスト広告 -->
+        <div class="ebay-pr-box">
+            <div class="ebay-pr-header">
+                <span class="ebay-pr-badge">PR</span>
+                <span class="ebay-pr-title">Search Konosuke Chishima (C-toy's) Sofubi on eBay</span>
+            </div>
+            <p class="ebay-pr-text">
+                Looking for Konosuke Chishima (C-toy's) soft vinyl figures like Chutchu the Mouse or Babababa? You can check current
+                listings and availability worldwide via eBay.
+            </p>
+            <div>
+                <a href="https://ebay.us/G4pP67" target="_blank" rel="nofollow noopener" class="ebay-pr-link">
+                    Browse Konosuke Chishima Sofubi Figures on eBay ➡
+                </a>
+            </div>
+            <p class="ebay-pr-note">
+                * External link to eBay. As an eBay Partner, this site may earn from qualifying purchases.
+            </p>
+        </div>
+        <!-- ここまでeBay専用テキスト広告 -->
+
+        </div>
+
+        <div style="margin-top: 50px; text-align: center;">
+            <a href="index.html" class="btn">Back to Collection</a>
+        </div>
+    </main>
+
+    <footer style="margin-top: 80px; padding: 40px 20px;">
+        <p style="font-size: 0.8rem; letter-spacing: 0.05em; color: #aaa;">
+            &copy; 2026 Kozou's Lab. — なないろまーぶる Since 2008
+        </p>
+        <p>
+        <a href="../privacy.html" style="color: #aaa; text-decoration: none; font-size: 0.7rem;">プライバシーポリシー</a>
+        <span style="color: #ccc; margin: 0 8px;">|</span>
+        <a href="../about.html" style="color: #aaa; text-decoration: none; font-size: 0.7rem;">運営者情報</a>
+        <span style="color: #ccc; margin: 0 8px;">|</span>
+        <a href="../contact.html" style="color: #aaa; text-decoration: none; font-size: 0.7rem;">お問い合わせ</a>
+        </p>
+
+    </footer>
+</body>
+</html>
