@@ -102,11 +102,29 @@
             border: 1px solid #eee;
         }
 
-        .main-image img {
+        /* --- 画像ギャラリーの調整 広告の画像のズレ修正 --- */
+        .main-image a {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .main-image img:not([width="0"]) {
             width: 100%;
             height: 100%;
             object-fit: contain;
         }
+
+        .main-image img[width="0"] {
+            position: absolute;
+            width: 0;
+            height: 0;
+            opacity: 0;
+            pointer-events: none;
+        }
+        /* --- 画像ギャラリーの調整 広告の画像のズレ修正 --- */
 
         .sub-images {
             display: flex;
@@ -396,28 +414,35 @@
                 </div>
             </div>
 
-        </div>
-
-        <!-- eBay専用テキスト広告 -->
-        <div class="ebay-pr-box">
-            <div class="ebay-pr-header">
-                <span class="ebay-pr-badge">PR</span>
-                <span class="ebay-pr-title">Yahoo!ショッピングで昭和レトロな企業マスコットを探す</span>
+            <!-- 広告カード -->           
+            <div class="stock-card">
+                <div class="card-header">
+                    <h2>日本カンパニーキャラ&シンボル大全</h2>
+                    <span class="tag">PR</span>
+                </div>
+                <div class="card-body">
+                    <div class="image-section">
+                        <div class="image-gallery">
+                            <div class="main-image">
+                                <!-- バリュコマ画像リンク（FLAVORS個別の商品画像） -->
+                                <a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789672&pid=892765979&vc_url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16779361%2F%3FvariantId%3D16779361" rel="nofollow"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789672&pid=892765979" height="1" width="0" border="0"><img src='images/PR20261204.png' border='0' width='183.211' height='244' style='object-fit: contain;'  /></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-section">
+                        <div class="description">
+                            タツミムック 2021 辰巳出版<br><br>
+                            不二家ペコちゃん、文明堂カンカンベア、エースコックのこぶたからコアラのマーチのコアラまで<br>
+                            60種以上の日本企業のマスコットの歴史が記載されています。<br>
+                             ➡ <strong>【楽天ブックス】<a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789672&pid=892765979&vc_url=https%3A%2F%2Fbooks.rakuten.co.jp%2Frb%2F16779361%2F%3FvariantId%3D16779361" rel="nofollow" style="color: #d35400; text-decoration: underline;"><img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789672&pid=892765979" height="1" width="0" border="0">日本カンパニーキャラ&amp;シンボル大全</a></strong>
+                        </div>
+                        <div class="memo">※外部サイト（楽天ブックス）へ移動します</div>
+                    </div>
+                </div>
             </div>
-            <p class="ebay-pr-text">
-                ケロちゃんコロちゃんや昭和レトロな企業マスコットをお探しですか？
-            </p>
-            <div>
-                <a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789672&pid=892763126" target="_blank" rel="nofollow noopener" class="ebay-pr-link">
-                    <img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789672&pid=892763126" height="1" width="1" border="0">Yahoo!ショッピングで企業マスコットを見る ➡
-                </a>
+            <!-- ここまで広告カード -->
 
-            </div>
-            <p class="ebay-pr-note">
-            ※Yahoo!ショッピングへの外部リンクです。
-            </p>
         </div>
-        <!-- ここまでeBay専用テキスト広告 -->
 
         <div style="margin-top: 50px; text-align: center;">
             <a href="index.html" class="btn">コレクション一覧へ戻る</a>
