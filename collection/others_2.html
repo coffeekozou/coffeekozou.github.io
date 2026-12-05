@@ -172,6 +172,69 @@
             color: #5d4037;
             border-bottom: none;
         }
+
+/* eBay専用テキスト広告ボックス（個別埋め込み用） */
+        .ebay-pr-box {
+            max-width: 880px;
+            margin: 40px auto;
+            padding: 20px 24px;
+            background-color: #faf7f2 !important;
+            border: 1px solid #e0d9ce !important;
+            border-radius: 12px;
+            text-align: left;
+            box-sizing: border-box;
+        }
+
+        .ebay-pr-header {
+            display: flex !important;
+            align-items: center !important;
+            gap: 10px !important;
+            margin-bottom: 10px !important;
+        }
+
+        .ebay-pr-badge {
+            font-size: 0.7rem !important;
+            font-weight: bold !important;
+            color: #fff !important;
+            background-color: #8d6e63 !important; /* 変数がない環境でも茶色になるよう直接指定 */
+            padding: 2px 8px !important;
+            border-radius: 4px !important;
+            letter-spacing: 0.05em !important;
+        }
+
+        .ebay-pr-title {
+            font-size: 0.95rem !important;
+            font-weight: bold !important;
+            color: #4a3f35 !important;
+        }
+
+        .ebay-pr-text {
+            font-size: 0.85rem !important;
+            line-height: 1.6 !important;
+            color: #555 !important;
+            margin: 0 0 12px 0 !important;
+        }
+
+        .ebay-pr-link {
+            display: inline-block !important;
+            font-size: 0.9rem !important;
+            font-weight: bold !important;
+            color: #8d6e63 !important;
+            text-decoration: underline !important;
+            text-underline-offset: 3px !important;
+        }
+
+        .ebay-pr-link:hover {
+            color: #5d4037 !important;
+        }
+
+        .ebay-pr-note {
+            font-size: 0.72rem !important;
+            color: #888 !important;
+            margin: 10px 0 0 0 !important;
+        }
+
+
     </style>
 
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9452786854049940"
@@ -208,8 +271,7 @@
 
         <div style="text-align: center; margin-bottom: 40px;">
             <h1 class="page-title">昭和レトログッズ その2</h1>
-            <p class="sub-text">Old but Gold. 昔なつかしいもの集めました。納めきれなかったものたち
-                <br>English version is under construction. Please stay tuned!
+            <p class="sub-text">中外製薬ハナハナ氏、ビーグルロンちゃん、タミフルのたみちゃんなど<br>
             </p>
         </div>
 
@@ -217,7 +279,7 @@
 
             <div class="stock-card">
                 <div class="card-header">
-                    <h2>ハナハナ氏</h2>
+                    <h2>中外製薬 ハナハナ氏</h2>
                     <span class="tag">指人形</span>
                 </div>
                 <div class="card-body">
@@ -249,7 +311,7 @@
 
             <div class="stock-card">
                 <div class="card-header">
-                    <h2>ビーグル</h2>
+                    <h2>中外製薬 ビーグルロンちゃん</h2>
                     <span class="tag">フィギュア</span>
                 </div>
                 <div class="card-body">
@@ -269,17 +331,36 @@
                     <div class="text-section">
                         <div class="description">
                             中外製薬グロンサンビーグル犬ロンちゃん<br>
-                            背中に「グロンサン」、お腹に「中外のビーグル」とあります。実験用ビーグルの人形らしいです。<br>
-                            犬好きなので、あまり詳細は調べたくないです…けれどもそういうことだからこそ、知る必要があるのだろうとも思います。興味のある方は、調べてみてください。
+                            背中には「グロンサン」、お腹には「Chugai's Beagle（中外のビーグル）」とプリントされています。このレトロなマスコットはビーグル犬をモデルにしています。
                         </div>
                         <div class="memo">入手：？</div>
                     </div>
                 </div>
             </div>
 
+        <!-- eBay専用テキスト広告 -->
+        <div class="ebay-pr-box">
+            <div class="ebay-pr-header">
+                <span class="ebay-pr-badge">PR</span>
+                <span class="ebay-pr-title">楽天市場で昭和の企業マスコットグッズを探す</span>
+            </div>
+            <p class="ebay-pr-text">
+                昭和レトロな企業マスコットや日本のヴィンテージノベルティフィギュアをお探しですか？
+            </p>
+            <div>
+                <a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789672&pid=892765979&vc_url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%2598%25AD%25E5%2592%258C%25E3%2580%2580%25E4%25BC%2581%25E6%25A5%25AD%25E3%2580%2580%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%25A9%25E3%2582%25AF%25E3%2582%25BF%25E3%2583%25BC%2F" target="_blank" rel="nofollow noopener" class="ebay-pr-link">
+                    <img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789672&pid=892765979" height="1" width="1" border="0">楽天市場で昭和の企業マスコットグッズを見る ➡
+                </a>
+            </div>
+            <p class="ebay-pr-note">
+            ※楽天市場への外部リンクです。
+            </p>
+        </div>
+        <!-- ここまでeBay専用テキスト広告 -->           
+
             <div class="stock-card">
                 <div class="card-header">
-                    <h2>たみちゃん</h2>
+                    <h2>日本ロシュ たみちゃん</h2>
                     <span class="tag">指人形</span>
                 </div>
                 <div class="card-body">
@@ -310,21 +391,21 @@
 
             <div class="stock-card">
                 <div class="card-header">
-                    <h2>ヒットくん</h2>
+                    <h2>加藤製薬 ヒットくん</h2>
                     <span class="tag">フィギュア</span>
                 </div>
                 <div class="card-body">
                     <div class="image-section">
                         <div class="image-gallery">
                             <div class="main-image">
-                                <img src="images/others-08_front.png" alt="加藤製薬ヒットくん前面" id="main-04">
+                                <img src="images/others-08_front.png" alt="加藤製薬ヒットくん" id="main-04">
                             </div>
                             <div class="sub-images">
-                                <img src="images/others-08_front.png" alt="加藤製薬ヒットくん前面"
+                                <img src="images/others-08_front.png" alt="加藤製薬ヒットくん"
                                     onclick="document.getElementById('main-04').src=this.src">
-                                <img src="images/others-08_back.png" alt="加藤製薬ヒットくん背面"
+                                <img src="images/others-08_back.png" alt="加藤製薬ヒットくん"
                                     onclick="document.getElementById('main-04').src=this.src">
-                                <img src="images/others-08_up.png" alt="加藤製薬ヒットくん横"
+                                <img src="images/others-08_up.png" alt="加藤製薬ヒットくん"
                                     onclick="document.getElementById('main-04').src=this.src">
                                 <img src="images/others-08_01_up.png" alt="加藤製薬ヒットくん拡大"
                                     onclick="document.getElementById('main-04').src=this.src">
@@ -344,6 +425,26 @@
                 </div>
             </div>
 
+        <!-- eBay専用テキスト広告 -->
+        <div class="ebay-pr-box">
+            <div class="ebay-pr-header">
+                <span class="ebay-pr-badge">PR</span>
+                <span class="ebay-pr-title">Yahoo!ショッピングで昭和レトロな企業マスコットを探す</span>
+            </div>
+            <p class="ebay-pr-text">
+                昭和レトロな企業マスコットをお探しですか？
+            </p>
+            <div>
+                <a href="//ck.jp.ap.valuecommerce.com/servlet/referral?sid=3789672&pid=892763126" target="_blank" rel="nofollow noopener" class="ebay-pr-link">
+                    <img src="//ad.jp.ap.valuecommerce.com/servlet/gifbanner?sid=3789672&pid=892763126" height="1" width="1" border="0">Yahoo!ショッピングで企業マスコットを見る ➡
+                </a>
+
+            </div>
+            <p class="ebay-pr-note">
+            ※Yahoo!ショッピングへの外部リンクです。
+            </p>
+        </div>
+        <!-- ここまでeBay専用テキスト広告 -->
 
         </div>
 
