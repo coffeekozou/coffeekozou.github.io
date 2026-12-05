@@ -127,11 +127,29 @@
             border: 1px solid #eee;
         }
 
-        .main-image img {
+        /* --- 画像ギャラリーの調整 広告の画像のズレ修正 --- */
+        .main-image a {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .main-image img:not([width="0"]) {
             width: 100%;
             height: 100%;
             object-fit: contain;
         }
+
+        .main-image img[width="0"] {
+            position: absolute;
+            width: 0;
+            height: 0;
+            opacity: 0;
+            pointer-events: none;
+        }
+        /* --- 画像ギャラリーの調整 広告の画像のズレ修正 --- */
 
         .sub-images {
             display: flex;
