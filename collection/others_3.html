@@ -165,6 +165,67 @@
             color: #5d4037;
         }
 
+/* eBay専用テキスト広告ボックス（個別埋め込み用） */
+        .ebay-pr-box {
+            max-width: 880px;
+            margin: 40px auto;
+            padding: 20px 24px;
+            background-color: #faf7f2 !important;
+            border: 1px solid #e0d9ce !important;
+            border-radius: 12px;
+            text-align: left;
+            box-sizing: border-box;
+        }
+
+        .ebay-pr-header {
+            display: flex !important;
+            align-items: center !important;
+            gap: 10px !important;
+            margin-bottom: 10px !important;
+        }
+
+        .ebay-pr-badge {
+            font-size: 0.7rem !important;
+            font-weight: bold !important;
+            color: #fff !important;
+            background-color: #8d6e63 !important; /* 変数がない環境でも茶色になるよう直接指定 */
+            padding: 2px 8px !important;
+            border-radius: 4px !important;
+            letter-spacing: 0.05em !important;
+        }
+
+        .ebay-pr-title {
+            font-size: 0.95rem !important;
+            font-weight: bold !important;
+            color: #4a3f35 !important;
+        }
+
+        .ebay-pr-text {
+            font-size: 0.85rem !important;
+            line-height: 1.6 !important;
+            color: #555 !important;
+            margin: 0 0 12px 0 !important;
+        }
+
+        .ebay-pr-link {
+            display: inline-block !important;
+            font-size: 0.9rem !important;
+            font-weight: bold !important;
+            color: #8d6e63 !important;
+            text-decoration: underline !important;
+            text-underline-offset: 3px !important;
+        }
+
+        .ebay-pr-link:hover {
+            color: #5d4037 !important;
+        }
+
+        .ebay-pr-note {
+            font-size: 0.72rem !important;
+            color: #888 !important;
+            margin: 10px 0 0 0 !important;
+        }
+
 
     </style>
 
@@ -265,6 +326,25 @@
                     </div>
                 </div>
             </div>
+
+        <!-- メルカリ専用テキスト広告 -->
+        <div class="ebay-pr-box">
+            <div class="ebay-pr-header">
+                <span class="ebay-pr-badge">PR</span>
+                <span class="ebay-pr-title">昭和の企業ノベルティを探す</span>
+            </div>
+            <p class="ebay-pr-text">
+                昭和時代の企業ノベルティお探しですか？ 貯金箱やフィギュア、なつかしい販促品が見つかるかも！
+            </p>
+            <div>
+                <a href="https://jp.mercari.com/search?afid=6577805879&keyword=%E6%98%AD%E5%92%8C%E3%80%80%E4%BC%81%E6%A5%AD%E3%80%80%E3%83%8E%E3%83%99%E3%83%AB%E3%83%86%E3%82%A3" target="_blank" rel="nofollow noopener" class="ebay-pr-link">
+                    メルカリで昭和の企業ノベルティを見る ➡
+                </a>
+            </div>
+            <p class="ebay-pr-note">
+            ※メルカリへの外部リンクです。
+            </p>
+        </div>
 
             <div class="stock-card">
                 <div class="card-header">
