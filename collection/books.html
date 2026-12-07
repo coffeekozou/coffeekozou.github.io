@@ -159,6 +159,68 @@
             font-weight: 700;
             color: #5d4037;
         }
+
+/* eBay専用テキスト広告ボックス（個別埋め込み用） */
+        .ebay-pr-box {
+            max-width: 880px;
+            margin: 40px auto;
+            padding: 20px 24px;
+            background-color: #faf7f2 !important;
+            border: 1px solid #e0d9ce !important;
+            border-radius: 12px;
+            text-align: left;
+            box-sizing: border-box;
+        }
+
+        .ebay-pr-header {
+            display: flex !important;
+            align-items: center !important;
+            gap: 10px !important;
+            margin-bottom: 10px !important;
+        }
+
+        .ebay-pr-badge {
+            font-size: 0.7rem !important;
+            font-weight: bold !important;
+            color: #fff !important;
+            background-color: #8d6e63 !important; /* 変数がない環境でも茶色になるよう直接指定 */
+            padding: 2px 8px !important;
+            border-radius: 4px !important;
+            letter-spacing: 0.05em !important;
+        }
+
+        .ebay-pr-title {
+            font-size: 0.95rem !important;
+            font-weight: bold !important;
+            color: #4a3f35 !important;
+        }
+
+        .ebay-pr-text {
+            font-size: 0.85rem !important;
+            line-height: 1.6 !important;
+            color: #555 !important;
+            margin: 0 0 12px 0 !important;
+        }
+
+        .ebay-pr-link {
+            display: inline-block !important;
+            font-size: 0.9rem !important;
+            font-weight: bold !important;
+            color: #8d6e63 !important;
+            text-decoration: underline !important;
+            text-underline-offset: 3px !important;
+        }
+
+        .ebay-pr-link:hover {
+            color: #5d4037 !important;
+        }
+
+        .ebay-pr-note {
+            font-size: 0.72rem !important;
+            color: #888 !important;
+            margin: 10px 0 0 0 !important;
+        }
+
     </style>
 
    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9452786854049940"
@@ -218,17 +280,43 @@
                     </div>
                     <div class="text-section">
                         <div class="description">
-                            睦月 三日生 (著) 1995 リトル・モア<br>
-                            みんなのアイドルペコちゃん他、サトちゃん、ピョンちゃん、ナショナル坊や、ソニー坊やなど、筆者が取材した当時のCMエピソードなど、カラー写真も豊富。
-                            <br>
-                            どんなものが存在するのか、集める際大変参考になりました。
-                            <br>
-                            何故こんなものが生まれたのか、謎解きの手引きにもなりました。
+                            みんなのアイドルペコちゃん他、サトちゃん、ピョンちゃん、ナショナル坊や、ソニー坊やなど、筆者が取材した当時のCMエピソードなど、カラー写真も豊富。<br>
+                            どんなものが存在するのか、集める際大変参考になりました。何故こんなものが生まれたのか、謎解きの手引きにもなりました。<br><br>
+                            書名：非売品グラフィティ（HIBAIHIN GRAFFITI）<br>
+                            著者：睦月 三日生<br>
+                            写真：M.S.PARK<br>
+                            出版社：リトル・モア（リトルモア）<br>
+                            発売日：1994年12月25日<br>
+                            判型・ページ数：A5判 / 286ページ<br>
+                            ISBN：978-4-947648-15-0（旧ISBN：4-947648-15-5）<br>
+                            定価：2,990円（税込）※刊行当時
                         </div>
                         <div class="memo">入手：2005年</div>
                     </div>
                 </div>
             </div>
+
+        <!-- メルカリ専用テキスト広告 -->
+        <div class="ebay-pr-box">
+            <div class="ebay-pr-header">
+                <span class="ebay-pr-badge">PR</span>
+                <span class="ebay-pr-title">非売品グラフィティ</span>
+            </div>
+            <p class="ebay-pr-text">
+                現在は絶版となっていますが、メルカリなどのフリマアプリなら出品されていることがあり、比較的入手しやすいです。<br>
+                グッズは興味なくても、一読する価値あるんじゃないかなと思います。おすすめです。<br>
+                （タイミングによって出品状況や価格が変わるので、気になる方は覗いてみてください。）
+            </p>
+            <div>
+                <a href="https://jp.mercari.com/search?afid=6577805879&keyword=%E9%9D%9E%E5%A3%B2%E5%93%81%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%83%86%E3%82%A3" target="_blank" rel="nofollow noopener" class="ebay-pr-link">
+                    メルカリで非売品グラフィティを見る ➡
+                </a>
+            </div>
+            <p class="ebay-pr-note">
+            ※メルカリへの外部リンクです。
+            </p>
+        </div>
+        <!-- ここまでメルカリ専用テキスト広告 -->           
 
             <div class="stock-card">
                 <div class="card-header">
@@ -250,10 +338,15 @@
                     </div>
                     <div class="text-section">
                         <div class="description">
-                            2007 講談社<br>
-                            北原照久氏所蔵のコレクションや不二家所蔵のコレクションなど、当時のエピソード付きで解説されています。
-                            <br>ペコちゃんが生まれた頃の不二家の様子や、店頭用のペコちゃんの歴史、ファッションなど、昭和の一部として記録されています。
-                            <br>その他、ノベルティとして配られていたものなど掲載されています。キーホルダーのおまけ付き
+                            北原照久氏所蔵のコレクションや不二家所蔵のコレクションなど、当時のエピソード付きで解説されています。<br>
+                            ペコちゃんが生まれた頃の不二家の様子や、店頭用のペコちゃんの歴史、ファッションなど、昭和の一部として記録されています。<br><br>
+                            書名：ペコちゃんBook（PekoBook）<br>
+                            編集：講談社 編<br>
+                            出版社：講談社<br>
+                            発売日：2007年11月頃（2007年刊）<br>
+                            判型・ページ数：B5変型判 / 191ページ<br>
+                            ISBN：978-4-06-214430-8（旧ISBN：4-06-214430-1）<br>
+                            特典：オリジナルキーホルダー（復刻版レトロペコちゃんフィギュア）付き
                         </div>
                         <div class="memo">入手：2007年</div>
                     </div>
