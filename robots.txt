@@ -1,0 +1,23 @@
+# OpenAI (ChatGPT)
+User-agent: GPTBot
+Disallow: /
+
+# GoogleのAI学習用（Google検索のクローラー「Googlebot」は別物なので影響しません）
+User-agent: Google-Extended
+Disallow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Disallow: /
+
+# ByteDance (TikTok系)
+User-agent: Bytespider
+Disallow: /
+
+# Meta (Facebook / Instagram)
+User-agent: FacebookBot
+Disallow: /
+
+# 通常の検索エンジン（Google・Bingなど）はすべて許可
+User-agent: *
+Allow: /
