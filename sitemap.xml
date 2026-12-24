@@ -6,11 +6,11 @@
   </url>
   <url>
     <loc>https://www.kozou-lab.com/collection/index.html</loc>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.kozou-lab.com/collection/satochan.html</loc>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.kozou-lab.com/collection/pyonchan.html</loc>
@@ -58,47 +58,47 @@
   </url>
   <url>
     <loc>https://www.kozou-lab.com/collection/modern-figures-vag.html</loc>
-    <priority>0.7</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.kozou-lab.com/collection/column.html</loc>
-    <priority>0.7</priority>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://www.kozou-lab.com/collection-English/index.html</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.kozou-lab.com/collection-English/satochan.html</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.kozou-lab.com/collection-English/pyonchan.html</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.kozou-lab.com/collection-English/others_1.html</loc>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.kozou-lab.com/collection-English/others_2.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.kozou-lab.com/collection-English/others_3.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.kozou-lab.com/collection-English/column-english.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.kozou-lab.com/collection-English/satochan.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kozou-lab.com/collection-English/pyonchan.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kozou-lab.com/collection-English/others_1.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kozou-lab.com/collection-English/others_2.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kozou-lab.com/collection-English/others_3.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.kozou-lab.com/collection-English/column-english.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.kozou-lab.com/collection-English/modern-figures.html</loc>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.kozou-lab.com/collection-English/modern-figures-vag.html</loc>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.kozou-lab.com/collection-English/books.html</loc>
@@ -114,6 +114,10 @@
   </url>
   <url>
     <loc>https://www.kozou-lab.com/privacy.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.kozou-lab.com/about_english.html</loc>
     <priority>0.5</priority>
   </url>
 </urlset>
